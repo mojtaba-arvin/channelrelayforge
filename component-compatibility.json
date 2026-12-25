@@ -1,0 +1,699 @@
+{
+  "$schema": "./component-compatibility.schema.json",
+  "schema_version": 1,
+  "policy_version": "1.0.40",
+  "components": {
+    "github-repository-bootstrap": {
+      "repository": "mojtaba-arvin/github-repository-bootstrap",
+      "version": "1.0.9",
+      "channel": "stable",
+      "commit": "fbfe8142ba5443260275c57dfb5c6fe182f27046",
+      "contracts": {
+        "manifest_schemas": [
+          2
+        ]
+      }
+    },
+    "github-agent-gateway": {
+      "repository": "mojtaba-arvin/github-agent-gateway",
+      "version": "0.3.3",
+      "channel": "stable",
+      "commit": "8b0b156156411db9cc4ba964e71cbe420a0dc75a",
+      "contracts": {
+        "request_protocol": "gateway-request:v1",
+        "task_contract": "task-v1",
+        "task_workflow_normalized_sha1": "d785de3bae92c46763cdb5890e0360d54d39caf1",
+        "installed_task_workflow_normalized_sha1": "1dc085de550372caaacff649e3ebb8bbc6fb775f"
+      }
+    }
+  },
+  "supported_combinations": [
+    {
+      "id": "bootstrap-dev18-gateway-dev31",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.18",
+        "github-agent-gateway": "0.1.0-dev.31"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev19-gateway-dev39",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.19",
+        "github-agent-gateway": "0.1.0-dev.39"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev20-gateway-dev39",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.20",
+        "github-agent-gateway": "0.1.0-dev.39"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev21-gateway-dev39",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.21",
+        "github-agent-gateway": "0.1.0-dev.39"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev22-gateway-dev39",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.22",
+        "github-agent-gateway": "0.1.0-dev.39"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev23-gateway-dev39",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.23",
+        "github-agent-gateway": "0.1.0-dev.39"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev24-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.24",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev26-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.26",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev27-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.27",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev28-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.28",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev29-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.29",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev30-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.30",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev31-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.31",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev32-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.32",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev33-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.33",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev34-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.34",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev35-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.35",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev36-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.36",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev37-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.37",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev38-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.38",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-dev39-gateway-rc7",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.39",
+        "github-agent-gateway": "0.1.0-rc.7"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-1-0-gateway-v0-1-0",
+      "components": {
+        "github-repository-bootstrap": "0.1.0",
+        "github-agent-gateway": "0.1.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-1-0-gateway-v0-1-1-rc-2",
+      "components": {
+        "github-repository-bootstrap": "0.1.0",
+        "github-agent-gateway": "0.1.1-rc.2"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-1-0-gateway-v0-1-1-rc-3",
+      "components": {
+        "github-repository-bootstrap": "0.1.0",
+        "github-agent-gateway": "0.1.1-rc.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-1-0-gateway-v0-1-1-rc-4",
+      "components": {
+        "github-repository-bootstrap": "0.1.0",
+        "github-agent-gateway": "0.1.1-rc.4"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-1-0-gateway-v0-1-1-rc-5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0",
+        "github-agent-gateway": "0.1.1-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-0-rc-3-gateway-v0-1-1-rc-5",
+      "components": {
+        "github-repository-bootstrap": "0.2.0-rc.3",
+        "github-agent-gateway": "0.1.1-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-0-rc-4-gateway-v0-1-1-rc-5",
+      "components": {
+        "github-repository-bootstrap": "0.2.0-rc.4",
+        "github-agent-gateway": "0.1.1-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-0-gateway-v0-1-1",
+      "components": {
+        "github-repository-bootstrap": "0.2.0",
+        "github-agent-gateway": "0.1.1"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-1-rc-1-gateway-v0-1-2",
+      "components": {
+        "github-repository-bootstrap": "0.2.1-rc.1",
+        "github-agent-gateway": "0.1.2"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-1-gateway-v0-1-2",
+      "components": {
+        "github-repository-bootstrap": "0.2.1",
+        "github-agent-gateway": "0.1.2"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-2-gateway-v0-1-2",
+      "components": {
+        "github-repository-bootstrap": "0.2.2",
+        "github-agent-gateway": "0.1.2"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-3-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.3",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-4-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.4",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-5-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.5",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-6-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.6",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-7-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.7",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-8-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.8",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-9-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.9",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-10-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.10",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-11-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.11",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-12-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.12",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-13-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.13",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-14-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.14",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-15-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.15",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-16-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.16",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-17-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.17",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-18-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.18",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-19-gateway-v0-2-0",
+      "components": {
+        "github-repository-bootstrap": "0.2.19",
+        "github-agent-gateway": "0.2.0"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-23-gateway-v0-3-3",
+      "components": {
+        "github-repository-bootstrap": "0.2.23",
+        "github-agent-gateway": "0.3.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-25-gateway-v0-3-3",
+      "components": {
+        "github-repository-bootstrap": "0.2.25",
+        "github-agent-gateway": "0.3.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-2-26-gateway-v0-3-3",
+      "components": {
+        "github-repository-bootstrap": "0.2.26",
+        "github-agent-gateway": "0.3.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v0-3-0-gateway-v0-3-3",
+      "components": {
+        "github-repository-bootstrap": "0.3.0",
+        "github-agent-gateway": "0.3.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v1-0-1-gateway-v0-3-3",
+      "components": {
+        "github-repository-bootstrap": "1.0.1",
+        "github-agent-gateway": "0.3.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v1-0-3-gateway-v0-3-3",
+      "components": {
+        "github-repository-bootstrap": "1.0.3",
+        "github-agent-gateway": "0.3.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v1-0-4-gateway-v0-3-3",
+      "components": {
+        "github-repository-bootstrap": "1.0.4",
+        "github-agent-gateway": "0.3.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v1-0-5-gateway-v0-3-3",
+      "components": {
+        "github-repository-bootstrap": "1.0.5",
+        "github-agent-gateway": "0.3.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v1-0-6-gateway-v0-3-3",
+      "components": {
+        "github-repository-bootstrap": "1.0.6",
+        "github-agent-gateway": "0.3.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v1-0-7-gateway-v0-3-3",
+      "components": {
+        "github-repository-bootstrap": "1.0.7",
+        "github-agent-gateway": "0.3.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v1-0-8-gateway-v0-3-3",
+      "components": {
+        "github-repository-bootstrap": "1.0.8",
+        "github-agent-gateway": "0.3.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    },
+    {
+      "id": "bootstrap-v1-0-9-gateway-v0-3-3",
+      "components": {
+        "github-repository-bootstrap": "1.0.9",
+        "github-agent-gateway": "0.3.3"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1"
+    }
+  ],
+  "unsupported_combinations": [
+    {
+      "id": "bootstrap-v1-with-gateway-protocol-v2",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.1",
+        "github-agent-gateway": "0.2.0-dev.1"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v2",
+      "task_contract": "task-v1",
+      "reason": "The current Bootstrap adapter implements gateway-request:v1 only; protocol v2 requires a reviewed adapter and migration."
+    },
+    {
+      "id": "bootstrap-dev25-gateway-rc5",
+      "components": {
+        "github-repository-bootstrap": "0.1.0-dev.25",
+        "github-agent-gateway": "0.1.0-rc.5"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1",
+      "reason": "The immutable v0.1.0-dev.25 tag points to a commit whose canonical VERSION is 0.1.0-dev.24. Do not consume or repair that tag; use the corrected v0.1.0-dev.26 release."
+    },
+    {
+      "id": "bootstrap-v0-2-21-gateway-v0-3-2-pending-template-update",
+      "components": {
+        "github-repository-bootstrap": "0.2.21",
+        "github-agent-gateway": "0.3.2"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1",
+      "reason": "Bootstrap v0.2.21 publishes the compatibility descriptor, but Gateway v0.3.2 does not authorize its immutable Template Update source. Keep this pair unsupported until Gateway reconciles the descriptor and publishes the matching release."
+    },
+    {
+      "id": "bootstrap-v0-2-20-gateway-v0-3-2-child-lock-invalid",
+      "components": {
+        "github-repository-bootstrap": "0.2.20",
+        "github-agent-gateway": "0.3.2"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1",
+      "reason": "The immutable Bootstrap v0.2.20 archive has a Gateway Skill lock version that does not match the pinned Gateway VERSION; Gateway Child qualification fails closed."
+    },
+    {
+      "id": "bootstrap-v0-2-22-gateway-v0-3-2-superseded",
+      "components": {
+        "github-repository-bootstrap": "0.2.22",
+        "github-agent-gateway": "0.3.2"
+      },
+      "manifest_schema": 2,
+      "gateway_protocol": "gateway-request:v1",
+      "task_contract": "task-v1",
+      "reason": "The v0.2.22 tag is retained but no release is published. Its child docs are pinned to Gateway v0.3.2 and predate the current v0.3.3 Template Update contract; superseded by v0.2.23."
+    }
+  ]
+}
